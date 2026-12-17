@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#E4574F"/>
-  <text x="32" y="42" font-size="30" text-anchor="middle" font-family="-apple-system,system-ui,sans-serif">💉</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="스킨콕 로고">
+  <rect width="64" height="64" rx="18" fill="#E4574F"/>
+  <path d="M32 11.5c9.2 10.8 14 17.6 14 24.6 0 8.3-6.3 14.4-14 14.4s-14-6.1-14-14.4c0-7 4.8-13.8 14-24.6Z" fill="#fff"/>
+  <circle cx="27.4" cy="35.4" r="2.4" fill="#8E2A25"/>
+  <circle cx="36.6" cy="35.4" r="2.4" fill="#8E2A25"/>
+  <path d="M29.1 41.3c1.8 1.7 4 1.7 5.8 0" stroke="#8E2A25" stroke-width="2.3" stroke-linecap="round" fill="none"/>
 </svg>

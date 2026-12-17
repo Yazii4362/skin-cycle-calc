@@ -3,21 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>피부과 시술 주기 계산기 | 보톡스·필러·레이저 리터치 D-day - 시술사이클</title>
-<meta name="description" content="보톡스, 필러, 레이저 토닝, 리프팅, 스킨부스터, 점 제거까지. 시술일과 종류를 넣으면 다음 리터치 권장일과 음주·사우나·운동·화장 주의 기간을 날짜로 계산합니다.">
+<title>피부과 시술 주기 계산기 | 보톡스·필러·레이저 리터치 D-day - 스킨콕</title>
+<meta name="description" content="보톡스, 필러, 레이저 토닝, 리프팅, 스킨부스터, 점 제거까지. 시술일과 종류를 넣으면 다음 리터치 권장일과 음주·사우나·운동·화장 주의 기간을 날짜로 계산합니다. 결과는 오늘의 처방전으로 정리됩니다.">
 <link rel="canonical" href="https://skin-cycle-calc.vercel.app/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="author" content="시술사이클">
+<meta name="author" content="스킨콕">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="시술사이클">
-<meta property="og:title" content="피부과 시술 주기 계산기 | 다음 리터치 D-day">
-<meta property="og:description" content="시술 종류와 시술일만 넣으면 다음 권장 시술일, 음주·사우나·운동·화장 주의 기간을 날짜로 알려 드립니다.">
+<meta property="og:site_name" content="스킨콕">
+<meta property="og:title" content="피부과 시술 주기 계산기 | 다음 리터치 D-day - 스킨콕">
+<meta property="og:description" content="시술 종류와 시술일만 넣으면 다음 권장 시술일, 음주·사우나·운동·화장 주의 기간을 날짜로 알려 드립니다. 초록색 처방전으로 한눈에.">
 <meta property="og:url" content="https://skin-cycle-calc.vercel.app/">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="피부과 시술 주기 계산기 | 시술사이클">
+<meta property="og:image" content="https://skin-cycle-calc.vercel.app/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="스킨콕 - 피부과 시술 주기 계산기 대표 이미지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="피부과 시술 주기 계산기 | 스킨콕">
 <meta name="twitter:description" content="보톡스·필러·레이저·리프팅 리터치 주기와 주의 기간 계산.">
+<meta name="twitter:image" content="https://skin-cycle-calc.vercel.app/img/og.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/favicon.svg">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -28,7 +33,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "시술사이클 - 피부과 시술 주기 계산기",
+  "name": "스킨콕 - 피부과 시술 주기 계산기",
   "url": "https://skin-cycle-calc.vercel.app/",
   "applicationCategory": "HealthApplication",
   "operatingSystem": "All",
@@ -37,12 +42,68 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "스킨콕",
+  "url": "https://skin-cycle-calc.vercel.app/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "보톡스는 몇 개월마다 맞아야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "보통 3~6개월, 주사 기준으로는 12~16주를 흔히 권합니다. 효과가 빨리 빠지는 편이라면 3개월, 오래 가는 편이라면 6개월까지 벌리기도 합니다. 너무 자주 맞으면 항체가 생길 수 있어 최소 3개월 간격을 지키는 것이 일반적입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "레이저 토닝은 꼭 2주 간격으로 받아야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "피부가 붉어지거나 각질이 생기면 회복될 때까지 기다려야 합니다. 대체로 2~4주 간격으로 5~10회를 권하며, 피부가 얇거나 예민하면 4주로 늘리는 편이 안전합니다. 간격이 너무 짧으면 오히려 색소 침착 위험이 커집니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "시술 후 사우나는 언제부터 가능한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "보톡스는 약 1주, 필러는 1주, 레이저 토닝은 2~3일, 프락셔널 레이저와 점 제거는 2주 정도를 권합니다. 열과 땀은 붓기와 색소 침착을 키울 수 있어, 시술 부위가 완전히 아물기 전에는 미루는 것이 좋습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "필러와 보톡스를 같은 날 받아도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "많은 병원에서 같은 날 시술합니다. 다만 부위와 순서에 따라 붓기 정도가 달라지므로, 두 시술을 함께 할 경우 회복 기간은 더 긴 쪽(필러)을 기준으로 잡으세요. 이 계산기에서는 두 시술을 따로 계산해 늦은 날짜를 기준으로 삼는 것을 권합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과와 병원에서 안내한 날짜가 달라요.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "병원 안내를 따르세요. 계산기는 일반적인 범위를 정리한 참고값이고, 병원은 사용한 장비와 피부 반응을 직접 확인했습니다. 계산 결과는 예약을 미리 계획할 때 참고하는 정도로 쓰면 좋습니다."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
 <header class="hdr">
   <div class="wrap hdr__in">
-    <a class="brand" href="/"><span class="brand__mark" aria-hidden="true">💉</span><span class="brand__name">시술사이클</span></a>
+    <a class="brand" href="/"><img class="brand__logo" src="/favicon.svg" width="31" height="31" alt="" aria-hidden="true"><span class="brand__name">스킨콕</span></a>
     <nav class="hdr__nav" aria-label="주요 메뉴">
       <a href="#calc">계산기</a>
       <a href="#guide">사용법</a>
@@ -53,15 +114,20 @@
 
 <main>
   <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Skin cycle</p>
-      <h1>다음 리터치,<br>언제가 좋을까요?</h1>
-      <p class="lede">보톡스·필러부터 레이저 토닝, 리프팅, 스킨부스터까지. 시술 종류와 시술일만 넣으면 다음 권장 시술일과 음주·사우나·운동·화장을 다시 해도 되는 날짜를 계산합니다.</p>
-      <ul class="hero__tags">
-        <li>8가지 시술</li>
-        <li>주의 기간 날짜로 확인</li>
-        <li>입력값 저장 안 함</li>
-      </ul>
+    <div class="wrap hero__in">
+      <div class="hero__txt">
+        <p class="eyebrow">스킨콕 · Skin Kok</p>
+        <h1>다음 리터치,<br>언제가 좋을까요?</h1>
+        <p class="lede">보톡스·필러부터 레이저 토닝, 리프팅, 스킨부스터까지. 시술 종류와 시술일만 넣으면 다음 권장 시술일과 음주·사우나·운동·화장을 다시 해도 되는 날짜를 계산합니다. 결과는 초록색 <strong>오늘의 처방전</strong>으로 정리해 드립니다.</p>
+        <ul class="hero__tags">
+          <li>8가지 시술</li>
+          <li>주의 기간 날짜로 확인</li>
+          <li>입력값 저장 안 함</li>
+        </ul>
+      </div>
+      <div class="hero__art">
+        <img src="/img/hero.webp" width="496" height="496" alt="분홍 물방울 캐릭터 옆에 앰플이 서 있는 3D 클레이 일러스트" fetchpriority="high" decoding="async">
+      </div>
     </div>
   </section>
 
@@ -105,13 +171,28 @@
       </form>
     </div>
 
-    <div class="result" id="result" aria-live="polite">
-      <div class="result__head">
-        <h2 class="result__title" id="resTitle">다음 권장 시술일</h2>
-        <span class="pill pill--brand" id="resPill">D-84</span>
+    <div class="rx" id="result" aria-live="polite">
+      <div class="rx__paper">
+        <div class="rx__in">
+          <div class="rx__top">
+            <span class="rx__seal"><span class="rx__cross" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4.5v15M4.5 12h15" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/></svg></span>오늘의 처방전</span>
+            <span class="pill pill--rx" id="resPill">D-84</span>
+          </div>
+          <p class="rx__meta"><span>스킨콕 피부과</span><span id="resMeta">시술일 · 보톡스</span></p>
+          <h2 class="rx__title" id="resTitle">보톡스 · 다음 권장 시술일</h2>
+          <div class="rx__body" id="resBody"></div>
+        </div>
+        <div class="rx__cut"><span><i>✂</i>절취선</span></div>
+        <div class="rx__do">
+          <h3>이렇게 하세요</h3>
+          <ul id="resDo"></ul>
+          <p class="rx__note" id="resNote"></p>
+        </div>
+        <div class="rx__foot">
+          <div class="rx__fine" id="resFoot"></div>
+          <div class="rx__stamp" aria-hidden="true"><span><b>스킨콕</b>처방</span></div>
+        </div>
       </div>
-      <div class="result__body" id="resBody"></div>
-      <div class="result__foot" id="resFoot"></div>
     </div>
 
     <div class="ad-slot" data-slot="result"></div>
@@ -122,18 +203,24 @@
       <h2>사용법</h2>
       <p>30초면 끝납니다.</p>
     </div>
-    <ol class="steps">
+    <ol class="steps3">
       <li>
-        <h3>시술 종류를 고릅니다</h3>
+        <div class="steps3__art"><img src="/img/step1.webp" width="480" height="480" alt="분홍 달력 카드와 주사기가 놀러 있는 3D 클레이 일러스트" loading="lazy" decoding="async"></div>
+        <span class="steps3__k">1단계 · 입력</span>
+        <h3>시술 종류와 날짜를 고릅니다</h3>
         <p>맞은 시술과 가장 가까운 항목을 선택하세요. 보톡스는 부위와 무관하게 같은 주기로 계산하고, 리프팅은 울쎄라·슈링크·써마지를 하나로 묶었습니다.</p>
       </li>
       <li>
-        <h3>시술받은 날짜를 넣습니다</h3>
+        <div class="steps3__art"><img src="/img/step2.webp" width="480" height="480" alt="초록 체크 표시가 놀러 있는 결과 카드를 그린 3D 클레이 일러스트" loading="lazy" decoding="async"></div>
+        <span class="steps3__k">2단계 · 결과 확인</span>
+        <h3>다음 시술일을 확인합니다</h3>
         <p>병원에서 시술을 받은 날을 선택하면 오늘까지 며칠이 지났는지, 다음 권장 시점까지 얼마나 남았는지 자동으로 계산합니다.</p>
       </li>
       <li>
+        <div class="steps3__art"><img src="/img/step3.webp" width="480" height="480" alt="세 개의 분홍 체크 원판과 잎, 물방울을 그린 3D 클레이 일러스트" loading="lazy" decoding="async"></div>
+        <span class="steps3__k">3단계 · 실천</span>
         <h3>주의 기간을 달력에 옮깁니다</h3>
-        <p>결과 카드의 날짜는 &lsquo;이날부터 가능&rsquo;을 뜻합니다. 음주·사우나·운동·화장 네 가지를 날짜로 보여 주니 캘린더에 그대로 적어 두면 편합니다.</p>
+        <p>처방전 날짜는 &lsquo;이날부터 가능&rsquo;을 뜻합니다. 음주·사우나·운동·화장 네 가지를 날짜로 보여 주니 캘린더에 그대로 적어 두면 편합니다.</p>
       </li>
     </ol>
 
@@ -163,9 +250,9 @@
       <p class="small">위 표는 여러 피부과의 일반적인 안내를 정리한 참고값입니다. 같은 시술도 장비 세기, 피부 두께, 나이, 복용약에 따라 달라집니다.</p>
 
       <h2>음주·사우나·운동·화장은 왜 기다려야 할까</h2>
-      <p><strong>음주</strong>는 혈관을 확장시켜 붓기와 멍을 오래가게 하고, 출혈을 늘립니다. 주사 시술 직후 술을 마시면 자리(papule)가 커지거나 멍이 번지기 쉽습니다. 보톡스는 3일, 필러는 2~3일, 레이저류는 2~3일을 흔히 권합니다.</p>
-      <p><strong>사우나·찜질방·반신욕</strong>은 체온과 혈류를 크게 올립니다. 레이저 후에는 열로 인해 색소 침착(PIH)이 생길 수 있어 1~2주를 권하고, 보톡스는 약효가 퍼지지 않도록 1주일 정도 피하는 편이 안전합니다.</p>
-      <p><strong>운동</strong>은 혈압과 얼굴 혈류를 올려 붓기·멍을 키웁니다. 가벼운 걷기는 괜찮지만, 땀이 나는 유산소나 무거운 근력 운동은 시술 종류에 따라 24시간에서 5일까지 미루는 것이 좋습니다.</p>
+      <p><strong>음주</strong>는 혈관을 확장시켜 붓기와 멍을 오래가게 하고, 출혈을 늘립니다. 주사 시술 직후 술을 마시면 자리(papule)가 커지거나 멍이 번지기 쉽습니다. 보톡스는 <u>3일</u>, 필러는 <u>2~3일</u>, 레이저류는 <u>2~3일</u>을 흔히 권합니다.</p>
+      <p><strong>사우나·찜질방·반신욕</strong>은 체온과 혈류를 크게 올립니다. 레이저 후에는 열로 인해 색소 침착(PIH)이 생길 수 있어 <u>1~2주</u>를 권하고, 보톡스는 약효가 퍼지지 않도록 <u>1주일</u> 정도 피하는 편이 안전합니다.</p>
+      <p><strong>운동</strong>은 혈압과 얼굴 혈류를 올려 붓기·멍을 키웁니다. 가벼운 걷기는 괜찮지만, 땀이 나는 유산소나 무거운 근력 운동은 시술 종류에 따라 <u>24시간에서 5일</u>까지 미루는 것이 좋습니다.</p>
       <p><strong>화장</strong>은 시술 자리가 아문 뒤에 하는 것이 원칙입니다. 보톡스처럼 바늘이 얇은 시술은 4시간 뒤부터, 레이저·점 제거는 하루에서 3일 뒤부터 권합니다.</p>
 
       <h2>병원 안내와 다를 때</h2>
@@ -183,7 +270,7 @@
     <div class="faq">
       <details open>
         <summary>보톡스는 몇 개월마다 맞아야 하나요?</summary>
-        <div class="faq__a"><p>보통 3~6개월, 주사 기준으로는 12~16주를 흔히 권합니다. 효과가 빨리 빠지는 편이라면 3개월, 오래 가는 편이라면 6개월까지 벌리기도 합니다. 너무 자주 맞으면 항체가 생길 수 있어 최소 3개월 간격을 지키는 것이 일반적입니다.</p></div>
+        <div class="faq__a"><p>보통 <u>3~6개월</u>, 주사 기준으로는 <u>12~16주</u>를 흔히 권합니다. 효과가 빨리 빠지는 편이라면 3개월, 오래 가는 편이라면 6개월까지 벌리기도 합니다. 너무 자주 맞으면 항체가 생길 수 있어 최소 3개월 간격을 지키는 것이 일반적입니다.</p></div>
       </details>
       <details>
         <summary>레이저 토닝은 꼭 2주 간격으로 받아야 하나요?</summary>
@@ -191,7 +278,7 @@
       </details>
       <details>
         <summary>시술 후 사우나는 언제부터 가능한가요?</summary>
-        <div class="faq__a"><p>보톡스는 약 1주, 필러는 1주, 레이저 토닝은 2~3일, 프락셔널 레이저와 점 제거는 2주 정도를 권합니다. 열과 땀은 붓기와 색소 침착을 키울 수 있어, 시술 부위가 완전히 아물기 전에는 미루는 것이 좋습니다.</p></div>
+        <div class="faq__a"><p>보톡스는 약 <u>1주</u>, 필러는 <u>1주</u>, 레이저 토닝은 <u>2~3일</u>, 프락셔널 레이저와 점 제거는 <u>2주</u> 정도를 권합니다. 열과 땀은 붓기와 색소 침착을 키울 수 있어, 시술 부위가 완전히 아물기 전에는 미루는 것이 좋습니다.</p></div>
       </details>
       <details>
         <summary>필러와 보톡스를 같은 날 받아도 되나요?</summary>
@@ -222,7 +309,7 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot__top">
-      <span class="foot__brand"><span class="brand__mark" aria-hidden="true">💉</span>시술사이클</span>
+      <span class="foot__brand"><img class="brand__logo" src="/favicon.svg" width="31" height="31" alt="" aria-hidden="true">스킨콕</span>
       <nav class="foot__links" aria-label="사이트 정보">
         <a href="/">홈</a>
         <a href="/about.html">사이트 소개</a>
@@ -232,8 +319,8 @@
       </nav>
     </div>
     <div class="foot__note">
-      <p>시술사이클의 계산 결과는 일반적으로 알려진 기준을 정리한 <strong>참고용 정보</strong>이며, 의학적 진단이나 처방이 아닙니다. 실제 시술 일정과 주의 사항은 시술받은 병원의 안내를 우선하세요.</p>
-      <p>© 2026 시술사이클. 문의: image4362@gmail.com</p>
+      <p>스킨콕의 계산 결과는 일반적으로 알려진 기준을 정리한 <strong>참고용 정보</strong>이며, 의학적 진단이나 처방이 아닙니다. 실제 시술 일정과 주의 사항은 시술받은 병원의 안내를 우선하세요.</p>
+      <p>© 2026 스킨콕. 문의: image4362@gmail.com</p>
     </div>
   </div>
 </footer>

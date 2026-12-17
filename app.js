@@ -124,13 +124,13 @@
 
     var pill = $("#resPill");
     if (dday > 0) {
-      pill.className = "pill pill--brand";
+      pill.className = "pill pill--rx";
       pill.textContent = "D-" + dday;
     } else if (dday === 0) {
-      pill.className = "pill pill--ok";
+      pill.className = "pill pill--rx";
       pill.textContent = "오늘이 적기";
     } else {
-      pill.className = "pill pill--warn";
+      pill.className = "pill pill--rx-warn";
       pill.textContent = Math.abs(dday) + "일 지남";
     }
 
@@ -155,6 +155,7 @@
     ];
 
     $("#resTitle").textContent = p.name + " · 다음 권장 시술일";
+    $("#resMeta").textContent = "발행 " + fmt(today()) + " · " + p.name;
     $("#resBody").innerHTML =
       '<div class="result__big">' + big + "</div>" +
       '<p class="result__sub">' + sub + "</p>" +
@@ -164,15 +165,15 @@
         '<li><span class="k">가장 늦은 날</span><span class="v">' + fmt(maxDate) + " <em>" + interval[1] + "일</em></span></li>" +
         '<li><span class="k">효과 유지</span><span class="v">' + p.hold + "</span></li>" +
         '<li><span class="k">회복 기간</span><span class="v">' + p.downtime + "</span></li>" +
-      "</ul>" +
-      '<div class="divider" style="margin:18px 0 4px"></div>' +
-      '<ul class="rows">' +
-        rows.map(function (r) {
-          return '<li><span class="rows__label"><i>' + r[0] + "</i>" + r[1] + "</span>" +
-            '<span class="rows__value">' + r[2].main + "<em>" + r[2].sub + "</em></span></li>";
-        }).join("") +
-      "</ul>" +
-      '<div class="box">' + p.tip + "</div>";
+      "</ul>";
+
+    $("#resDo").innerHTML =
+      rows.map(function (r) {
+        return "<li><b>" + r[1] + "</b>은 <em>" + r[2].main + "</em>부터 괜찮아요</li>";
+      }).join("") +
+      "<li>다음 리터치는 <em>" + fmtShort(target) + "</em> 무렵으로 달력에 적어 두세요</li>";
+
+    $("#resNote").innerHTML = "<b>알아두세요</b> — " + p.tip;
 
     $("#resFoot").innerHTML =
       "시술일 " + fmt(procDate) + " · " + elapsed + "일 경과 · " + nf(Math.min(100, (elapsed / ((interval[0] + interval[1]) / 2)) * 100)) + "% 진행<br>" +
