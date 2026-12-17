@@ -25,6 +25,8 @@
 <div id="frame"><iframe id="f" src="https://skin-cycle-calc.vercel.app/" title="mobile preview" aria-hidden="true" tabindex="-1"></iframe></div>
 <script>
   var f = document.getElementById("f");
+  var q = new URLSearchParams(location.search).get("u");
+  if (q) { f.src = q; }
   document.getElementById("bar").addEventListener("click", function (e) {
     var b = e.target.closest("button");
     if (b) f.src = b.getAttribute("data-u");
