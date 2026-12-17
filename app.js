@@ -169,7 +169,7 @@
 
     $("#resDo").innerHTML =
       rows.map(function (r) {
-        return "<li><b>" + r[1] + "</b>은 <em>" + r[2].main + "</em>부터 괜찮아요</li>";
+        return "<li><b>" + r[1] + "</b> — <em>" + r[2].main + "</em> 괜찮아요</li>";
       }).join("") +
       "<li>다음 리터치는 <em>" + fmtShort(target) + "</em> 무렵으로 달력에 적어 두세요</li>";
 

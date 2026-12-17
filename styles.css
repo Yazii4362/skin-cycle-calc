@@ -858,7 +858,7 @@ u.hl--warn, .hl-underline--warn {
   content: "";
   position: absolute;
   left: 12px; right: 12px; top: 50%;
-  border-top: 1.5px dashed #BFE6CF;
+  border-top: 1.6px dashed #A9DDBF;
 }
 .rx__cut span {
   position: relative;
@@ -950,17 +950,17 @@ u.hl--warn, .hl-underline--warn {
   flex: 0 0 auto;
   display: grid;
   place-items: center;
-  width: 66px; height: 66px;
-  border: 2px dashed #52A87C;
+  width: 70px; height: 70px;
+  border: 2.2px dashed #3E9A6C;
   border-radius: 50%;
-  color: #2E8B5E;
+  color: #287D51;
   font-size: 9px;
   font-weight: 850;
   line-height: 1.4;
   letter-spacing: .04em;
   text-align: center;
   transform: rotate(-11deg);
-  opacity: .78;
+  opacity: .9;
 }
 .rx__stamp b { display: block; font-size: 11px; letter-spacing: .02em; }
 
