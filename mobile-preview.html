@@ -27,6 +27,11 @@
   var f = document.getElementById("f");
   var q = new URLSearchParams(location.search).get("u");
   if (q) { f.src = q; }
+  var h = new URLSearchParams(location.search).get("h");
+  if (h) {
+    f.style.height = h + "px";
+    document.getElementById("frame").style.height = h + "px";
+  }
   document.getElementById("bar").addEventListener("click", function (e) {
     var b = e.target.closest("button");
     if (b) f.src = b.getAttribute("data-u");
